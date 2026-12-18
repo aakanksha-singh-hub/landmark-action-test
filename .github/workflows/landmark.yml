@@ -1,0 +1,14 @@
+name: landmark
+on: pull_request
+permissions:
+  contents: read
+  pull-requests: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: mihirphalke1/Infer-a-Thon@mentoring-demo
+        with:
+          paths: sports-shop.html
+          fail-on: none
